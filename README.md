@@ -1,55 +1,51 @@
-<h1 align="center">Reynand V. Ocso</h1>
+<h1 align="center">Hi 👋, I'm Reynand V. Ocso</h1>
 <h3 align="center">Full Stack Software Engineer | .NET, Angular & Python</h3>
-<p align="center">Enterprise Software • AI & Document Intelligence • Cloud & DevOps</p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/reynand-ocso-226b41218/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:rocso58@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=jahla2&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=jahla2&label=Profile%20views&color=0e75b6&style=flat" alt="jahla2" /> </p>
+
+I'm a Full Stack Software Engineer from the Philippines, with nearly three years of professional experience building enterprise applications, financial systems, and intelligent document-processing solutions.
+
+- 💼 Currently working at **MyRepsoft**, contributing to enterprise software, AI-powered document automation, and cloud infrastructure.
+- 💬 Ask me about **.NET, Angular, Python, Clean Architecture, CQRS, and REST APIs**.
+- 🤖 Working with **OCR, RAG, LLM integration, and Agentic AI**.
+- ☁️ Experience with **Docker, AWS, Akamai, Cloudflare, and CI/CD**.
+- 🌱 Currently exploring **Go, distributed systems, and GPU-accelerated AI**.
+- 📫 How to reach me **rocso58@gmail.com**
+
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://www.linkedin.com/in/reynand-ocso-226b41218/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
 </p>
 
-## About Me
-
-I'm a Full Stack Software Engineer based in the Philippines with nearly three years of professional experience building enterprise applications, financial systems, and intelligent document-processing solutions.
-
-Currently at **MyRepsoft**, I contribute to enterprise software development, AI-powered document automation, backend services, and cloud infrastructure. I work with international engineering teams to build reliable, maintainable software that solves real business problems.
-
-## What I Work On
-
-- **Enterprise software:** Develop and maintain financial and multi-tenant applications using .NET, Angular, Python, and PostgreSQL.
-- **AI & document intelligence:** Implement document extraction and automation workflows using OCR, retrieval-augmented generation (RAG), and LLM integration.
-- **Backend engineering:** Contribute to REST APIs, asynchronous processing, and scalable services using Clean Architecture and CQRS.
-- **Cloud & DevOps:** Support containerized deployments, CI/CD pipelines, cloud infrastructure, and application monitoring.
-- **Engineering collaboration:** Work with international teams to improve system reliability, performance, and maintainability.
-
-## Technical Stack
-
-| Area | Technologies |
-| --- | --- |
-| Backend | C#, .NET 8, ASP.NET Core, Python, FastAPI, Dapper, MediatR |
-| Frontend | Angular, TypeScript, React, JavaScript, HTML, CSS |
-| Databases & Storage | PostgreSQL, MongoDB, MySQL, Redis, S3-compatible storage |
-| AI & Automation | OCR, RAG, LLM integration, Agentic AI, Ollama, vector databases |
-| Cloud & DevOps | Docker, Linux, AWS, Akamai Cloud, Cloudflare, NGINX, GitHub Actions |
-| APIs & Security | REST APIs, API gateways, Server-Sent Events (SSE), JWT, IdentityServer, RBAC |
-| Monitoring & Tools | Datadog, Git, GitHub, Postman |
-
-## Engineering Principles
-
-Clean Architecture • Domain-Driven Design (DDD) • CQRS • SOLID • KISS • DRY • YAGNI • API-first development • Secure multi-tenancy
-
-## Currently Exploring
-
-- Go and high-performance backend services
-- Distributed systems and microservices
-- GPU-accelerated OCR and inference
-- Advanced agentic AI workflows
-- Infrastructure automation and system reliability
-
-## GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=jahla2&layout=compact&theme=github_dark&hide_border=true" alt="Most used public repository languages" />
+<h3 align="left">Languages and Tools:</h3>
+<p align="left">
+  <a href="https://learn.microsoft.com/dotnet/csharp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" title="C#" width="40" height="40" /></a>
+  <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg" alt=".NET" title=".NET" width="40" height="40" /></a>
+  <a href="https://angular.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" alt="Angular" title="Angular" width="40" height="40" /></a>
+  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="40" height="40" /></a>
+  <a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40" /></a>
+  <a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" title="FastAPI" width="40" height="40" /></a>
+  <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="40" height="40" /></a>
+  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" title="MongoDB" width="40" height="40" /></a>
+  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="40" height="40" /></a>
+  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="40" height="40" /></a>
+  <a href="https://aws.amazon.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" title="AWS" width="40" height="40" /></a>
+  <a href="https://www.cloudflare.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cloudflare/cloudflare-original.svg" alt="Cloudflare" title="Cloudflare" width="40" height="40" /></a>
+  <a href="https://github.com/features/actions" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" title="GitHub Actions" width="40" height="40" /></a>
+  <a href="https://nginx.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="NGINX" title="NGINX" width="40" height="40" /></a>
+  <a href="https://react.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" title="React" width="40" height="40" /></a>
+</p>
+<p align="left">
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" title="Git" width="40" height="40" /></a>
+  <a href="https://developer.android.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="Android" title="Android" width="40" height="40" /></a>
+  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="Bootstrap" title="Bootstrap" width="40" height="40" /></a>
+  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" title="CSS3" width="40" height="40" /></a>
+  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" title="HTML5" width="40" height="40" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="40" height="40" /></a>
+  <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="Kotlin" title="Kotlin" width="40" height="40" /></a>
+  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" title="MySQL" width="40" height="40" /></a>
+  <a href="https://www.php.net" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" title="PHP" width="40" height="40" /></a>
+  <a href="https://postman.com" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" title="Postman" width="40" height="40" /></a>
 </p>
 
-<p align="center"><sub>Public repository statistics may not reflect private professional work.</sub></p>
+<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=jahla2&show_icons=true&locale=en&layout=compact" alt="jahla2" /></p>
