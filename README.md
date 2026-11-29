@@ -3,19 +3,13 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=jahla2&label=Profile%20views&color=0e75b6&style=flat" alt="jahla2" /> </p>
 
-I'm a Full Stack Software Engineer based in the Philippines, focused on building scalable, secure and maintainable software.
+I'm a Full Stack Software Engineer from the Philippines, focused on building scalable, secure and maintainable software.
 
-- Currently working at **MyRepsoft**.
-- Experienced in full-stack development, software architecture and cloud technologies.
-- Interested in distributed systems and automation.
-- Contact: [rocso58@gmail.com](mailto:rocso58@gmail.com)
-
-### Selected Projects
-
-- [Xentra](https://github.com/jahla2/Xentra) — Infrastructure operations platform.
-- [Nexr](https://github.com/jahla2/nxer) — AI service integration platform.
-- [PlateWatch](https://github.com/jahla2/platewatch-ai) — Real-time event monitoring application.
-- [ZenoAI](https://github.com/jahla2/Zeno-AI-Coding-Assistant) — Developer productivity toolkit.
+- 💼 Currently working at **MyRepsoft**.
+- 💬 Ask me about **.NET, Angular, Python and software architecture**.
+- ☁️ Experienced with **cloud technologies, Docker and CI/CD**.
+- 🌱 Exploring **Go, distributed systems and automation**.
+- 📫 How to reach me **[rocso58@gmail.com](mailto:rocso58@gmail.com)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
@@ -34,7 +28,7 @@ I'm a Full Stack Software Engineer based in the Philippines, focused on building
   <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" title="MongoDB" width="40" height="40" /></a>
   <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="40" height="40" /></a>
   <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="40" height="40" /></a>
-  <a href="https://aws.amazon.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" title="AWS" width="40" height="40" /></a>
+  <a href="https://aws.amazon.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" title="AWS" width="40" height="40" /></a>
   <a href="https://www.cloudflare.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cloudflare/cloudflare-original.svg" alt="Cloudflare" title="Cloudflare" width="40" height="40" /></a>
   <a href="https://github.com/features/actions" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" title="GitHub Actions" width="40" height="40" /></a>
   <a href="https://nginx.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="NGINX" title="NGINX" width="40" height="40" /></a>
@@ -54,3 +48,10 @@ I'm a Full Stack Software Engineer based in the Philippines, focused on building
 </p>
 
 <p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=jahla2&show_icons=true&locale=en&layout=compact" alt="jahla2" /></p>
+
+<h3 align="left">Selected Projects:</h3>
+
+- [Xentra](https://github.com/jahla2/Xentra) — Infrastructure operations platform.
+- [Nexr](https://github.com/jahla2/nxer) — AI service integration platform.
+- [PlateWatch](https://github.com/jahla2/platewatch-ai) — Real-time event monitoring application.
+- [ZenoAI](https://github.com/jahla2/Zeno-AI-Coding-Assistant) — Developer productivity toolkit.
