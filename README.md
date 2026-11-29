@@ -5,7 +5,7 @@
 
 I'm a Full Stack Software Engineer from the Philippines, focused on building scalable, secure and maintainable software.
 
-- 💼 Currently working at **MyRepsoft**.
+- 💼 Working on enterprise software and cloud-based applications.
 - 💬 Ask me about **.NET, Angular, Python and software architecture**.
 - ☁️ Experienced with **cloud technologies, Docker and CI/CD**.
 - 🌱 Exploring **Go, distributed systems and automation**.
