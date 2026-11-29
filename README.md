@@ -1,20 +1,55 @@
-<h1 align="center">Hi 👋, I'm Reynand V. Ocso</h1>
-<h3 align="center">A passionate Software Developer from Philippines</h3>
+<h1 align="center">Reynand V. Ocso</h1>
+<h3 align="center">Full Stack Software Engineer | .NET, Angular & Python</h3>
+<p align="center">Enterprise Software • AI & Document Intelligence • Cloud & DevOps</p>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=jahla2&label=Profile%20views&color=0e75b6&style=flat" alt="jahla2" /> </p>
-
-- 🌱 I’m currently learning **GO ,PYTHON & AGENTIC AI**
-
-- 💬 Ask me about **PHP**
-
-- 📫 How to reach me **Rocso58@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/reynand-ocso-226b41218/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/reynand-ocso-226b41218" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/reynand-ocso-226b41218/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:rocso58@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=jahla2&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> </p>
+## About Me
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=jahla2&show_icons=true&locale=en&layout=compact" alt="jahla2" /></p>
+I'm a Full Stack Software Engineer based in the Philippines with nearly three years of professional experience building enterprise applications, financial systems, and intelligent document-processing solutions.
+
+Currently at **MyRepsoft**, I contribute to enterprise software development, AI-powered document automation, backend services, and cloud infrastructure. I work with international engineering teams to build reliable, maintainable software that solves real business problems.
+
+## What I Work On
+
+- **Enterprise software:** Develop and maintain financial and multi-tenant applications using .NET, Angular, Python, and PostgreSQL.
+- **AI & document intelligence:** Implement document extraction and automation workflows using OCR, retrieval-augmented generation (RAG), and LLM integration.
+- **Backend engineering:** Contribute to REST APIs, asynchronous processing, and scalable services using Clean Architecture and CQRS.
+- **Cloud & DevOps:** Support containerized deployments, CI/CD pipelines, cloud infrastructure, and application monitoring.
+- **Engineering collaboration:** Work with international teams to improve system reliability, performance, and maintainability.
+
+## Technical Stack
+
+| Area | Technologies |
+| --- | --- |
+| Backend | C#, .NET 8, ASP.NET Core, Python, FastAPI, Dapper, MediatR |
+| Frontend | Angular, TypeScript, React, JavaScript, HTML, CSS |
+| Databases & Storage | PostgreSQL, MongoDB, MySQL, Redis, S3-compatible storage |
+| AI & Automation | OCR, RAG, LLM integration, Agentic AI, Ollama, vector databases |
+| Cloud & DevOps | Docker, Linux, AWS, Akamai Cloud, Cloudflare, NGINX, GitHub Actions |
+| APIs & Security | REST APIs, API gateways, Server-Sent Events (SSE), JWT, IdentityServer, RBAC |
+| Monitoring & Tools | Datadog, Git, GitHub, Postman |
+
+## Engineering Principles
+
+Clean Architecture • Domain-Driven Design (DDD) • CQRS • SOLID • KISS • DRY • YAGNI • API-first development • Secure multi-tenancy
+
+## Currently Exploring
+
+- Go and high-performance backend services
+- Distributed systems and microservices
+- GPU-accelerated OCR and inference
+- Advanced agentic AI workflows
+- Infrastructure automation and system reliability
+
+## GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=jahla2&layout=compact&theme=github_dark&hide_border=true" alt="Most used public repository languages" />
+</p>
+
+<p align="center"><sub>Public repository statistics may not reflect private professional work.</sub></p>
