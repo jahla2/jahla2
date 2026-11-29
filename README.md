@@ -1,16 +1,21 @@
 <h1 align="center">Hi 👋, I'm Reynand V. Ocso</h1>
-<h3 align="center">Full Stack Software Engineer | .NET, Angular & Python</h3>
+<h3 align="center">Full Stack Software Engineer | .NET, Angular & Cloud</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=jahla2&label=Profile%20views&color=0e75b6&style=flat" alt="jahla2" /> </p>
 
-I'm a Full Stack Software Engineer from the Philippines, with nearly three years of professional experience building enterprise applications, financial systems, and intelligent document-processing solutions.
+I'm a Full Stack Software Engineer based in the Philippines, focused on building scalable, secure and maintainable software.
 
-- 💼 Currently working at **MyRepsoft**, contributing to enterprise software, AI-powered document automation, and cloud infrastructure.
-- 💬 Ask me about **.NET, Angular, Python, Clean Architecture, CQRS, and REST APIs**.
-- 🤖 Working with **OCR, RAG, LLM integration, and Agentic AI**.
-- ☁️ Experience with **Docker, AWS, Akamai, Cloudflare, and CI/CD**.
-- 🌱 Currently exploring **Go, distributed systems, and GPU-accelerated AI**.
-- 📫 How to reach me **rocso58@gmail.com**
+- Currently working at **MyRepsoft**.
+- Experienced in full-stack development, software architecture and cloud technologies.
+- Interested in distributed systems and automation.
+- Contact: [rocso58@gmail.com](mailto:rocso58@gmail.com)
+
+### Selected Projects
+
+- [Xentra](https://github.com/jahla2/Xentra) — Infrastructure operations platform.
+- [Nexr](https://github.com/jahla2/nxer) — AI service integration platform.
+- [PlateWatch](https://github.com/jahla2/platewatch-ai) — Real-time event monitoring application.
+- [ZenoAI](https://github.com/jahla2/Zeno-AI-Coding-Assistant) — Developer productivity toolkit.
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
